@@ -1,7 +1,7 @@
 [project]
 name = "camera"
 version = "0.1.0"
-description = "Add your description here"
+description = "Camera agent which is responsible for taking and sending pictures"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
