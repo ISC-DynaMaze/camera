@@ -7,3 +7,4 @@ prosody/prosody-data/*
 *.dat
 
 .python-versiong
+uv.lock
