@@ -1,7 +1,5 @@
 FROM python:3.12.9
 
-COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
-
 WORKDIR /app
 
 RUN apt-get update && \
@@ -12,8 +10,8 @@ RUN apt-get update && \
     libglib2.0-0 \
     && rm -rf /var/lib/apt/lists/*
 
-COPY pyproject.toml .
-RUN uv sync
+COPY requirements.txt .
+RUN pip install -r requirements.txt
 
 COPY agent/ ./agent/
 
