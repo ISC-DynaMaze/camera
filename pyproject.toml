@@ -1,0 +1,11 @@
+[project]
+name = "camera"
+version = "0.1.0"
+description = "Camera agent which is responsible for taking and sending pictures"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "opencv-python>=4.13.0.92",
+    "spade>=4.1.2",
+]
